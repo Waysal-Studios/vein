@@ -1,0 +1,6 @@
+name: SpeakerSMP_VeinTree_VeinMine
+version: '1.0.0'
+main: com.speakersmp.veinmine.SpeakerSMPVeinMineTree
+api-version: '26.2'
+folia-supported: true
+description: Combined Veinmine and Veintree plugin for SpeakerSMP on Minecraft 26.2.

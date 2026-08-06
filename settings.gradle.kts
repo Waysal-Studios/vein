@@ -1,0 +1,1 @@
+rootProject.name = "speakersmp_vientree_vienmine"
