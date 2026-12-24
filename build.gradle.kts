@@ -2,8 +2,14 @@ plugins {
     java
 }
 
-group = "com.speakersmp.veinmine"
-version = "1.0.0"
+group = "com.waysalstudios.vein"
+version = "2.0.0"
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}
 
 repositories {
     mavenCentral()
@@ -11,9 +17,14 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.2.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.4.build.71-alpha")
 }
 
-tasks.withType<JavaCompile> {
+tasks.withType<JavaCompile>().configureEach {
     options.encoding = "UTF-8"
+    options.release.set(25)
+}
+
+tasks.jar {
+    archiveBaseName.set("Vein")
 }

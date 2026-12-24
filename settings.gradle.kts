@@ -1,1 +1,1 @@
-rootProject.name = "speakersmp_vientree_vienmine"
+rootProject.name = "vein"
